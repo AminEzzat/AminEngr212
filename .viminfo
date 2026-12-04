@@ -10,19 +10,66 @@
 
 # hlsearch on (H) or off (h):
 ~h
+# Last Search Pattern:
+~MSle0/alias
+
+# Last Substitute Search Pattern:
+~MSle0~&He
+
+# Last Substitute String:
+$She
+
 # Command Line History (newest to oldest):
 :wq
-|2,0,1793308454,,"wq"
+|2,0,1796368839,,"wq"
+:7,8t$
+|2,0,1796368788,,"7,8t$"
+:8s/He/She/
+|2,0,1796368774,,"8s/He/She/"
+:%d
+|2,0,1796367757,,"%d"
+:q!
+|2,0,1796344445,,"q!"
+:q:q!
+|2,0,1796344436,,"q:q!"
 :set number
-|2,0,1793308106,,"set number"
+|2,0,1796342725,,"set number"
+:q
+|2,0,1794357384,,"q"
+:%s/,/ /g
+|2,0,1794357090,,"%s/,/ /g"
+:%s/ ,/ /g
+|2,0,1794356848,,"%s/ ,/ /g"
+:%s/Windows/UNIX/g
+|2,0,1794356534,,"%s/Windows/UNIX/g"
+:3s/everyone/engineers/
+|2,0,1794356511,,"3s/everyone/engineers/"
+:s/everyone/computer scientists/
+|2,0,1794356478,,"s/everyone/computer scientists/"
+:s/everyone/students
+|2,0,1794356432,,"s/everyone/students"
 :qa!
 |2,0,1793307531,,"qa!"
-:q
-|2,0,1793307515,,"q"
 :qa
 |2,0,1793306857,,"qa"
 
 # Search String History (newest to oldest):
+? He
+|2,1,1796368774,,"He"
+?/alias
+|2,1,1796366269,47,"alias"
+?/\$
+|2,1,1796366195,47,"\\$"
+?/=
+|2,1,1796366116,47,"="
+? ,
+|2,1,1794357090,,","
+? @$
+|2,1,1794356812,,"@$"
+? Windows
+|2,1,1794356534,,"Windows"
+? everyone
+|2,1,1794356511,,"everyone"
 
 # Expression History (newest to oldest):
 
@@ -31,85 +78,361 @@
 # Debug Line History (newest to oldest):
 
 # Registers:
-"0	LINE	0
-	Durkio told me he been on some positive shit, yeah, yeah
-	Lately, I just wanna show up and body some shit, yeah, yeah
-	Always been a lil' mathematician, lately it's cash I'm gettin'
-|3,0,0,1,3,0,1793308146,"Durkio told me he been on some positive shit, yeah, yeah","Lately, I just wanna show up and body some shit, yeah, yeah","Always been a lil' mathematician, lately it's cash I'm gettin'"
-""1	CHAR	0
+""0	LINE	0
+	He used to meet me on the Eastside
+|3,1,0,1,1,0,1796368760,"He used to meet me on the Eastside"
+"1	LINE	0
 	
 	
-|3,1,1,0,2,0,1793308184,"",""
+	285
+<Open your script again and edit it so that in addition to printing the absolute path of your current working directory, it also lists the contents of the current working directory.  Add comments and update the program header if necessary. Paste the contents of your script here.
+	Response: cat wd.sh (updated):
+	#!/bin/bash
+	#################
+	# Author: Amin
+	# Date: Dec 3, 2026
+	# Description: Prints the absolute path of the current working directory and lists its contents
+	#################
+	
+	# Print the absolute path of the current directory
+	pwd
+	
+	# List the contents of the current directory
+	ls
+	 
+	Save your file and execute your script again. What was the output of your script?
+	Response: It printed the absolute path to the Lab9 folder, followed by the files in that folder. [VERIFY: paste your exact output. It should include wd.sh.]
+|3,0,1,1,19,0,1796367757,"","","Open your script again and edit it so that in addition to printing the absolute path of your current working directory, it also lists the contents of the current working directory.  Add comments and update the program header if necessary. Paste the contents of your script here.","Response: cat wd.sh (updated):","#!/bin/bash","#################","# Author: Amin","# Date: Dec 3, 2026",>97
+|<"# Description: Prints the absolute path of the current working directory and lists its contents","#################","","# Print the absolute path of the current directory","pwd","","# List the contents of the current directory","ls"," ","Save your file and execute your script again. What was the output of your script?","Response: It printed the absolute path to the Lab9 folder, followed by the files in that folder. [VERIFY: paste your exact output. It should include wd.sh.]"
 "2	LINE	0
+	#!/bin/bash
+	
+	#################
+	# Author: Amin
+	# Date: Dec 3, 2026
+	# Description: Prints the absolute path of the current working directory
+	#################
+	
+	# pwd prints the absolute path of the current directory
+	pwd
+|3,0,2,1,10,0,1796367738,"#!/bin/bash","","#################","# Author: Amin","# Date: Dec 3, 2026","# Description: Prints the absolute path of the current working directory","#################","","# pwd prints the absolute path of the current directory","pwd"
+"3	CHAR	0
+	
+	
+|3,0,3,0,2,0,1793308184,"",""
+"4	LINE	0
 	Never thought I would make it out (never thought I'd make it out)
-|3,0,2,1,1,0,1793308179,"Never thought I would make it out (never thought I'd make it out)"
+|3,0,4,1,1,0,1793308179,"Never thought I would make it out (never thought I'd make it out)"
 "-	CHAR	0
-	>
-|3,0,36,0,1,0,1793305939,">"
+	f
+|3,0,36,0,1,0,1796366340,"f"
 
 # File marks:
-'0  1  3  ~/Lab7/all_my_life.txt
-|4,48,1,3,1793308454,"~/Lab7/all_my_life.txt"
-'1  4  0  ~/example1.txt
-|4,49,4,0,1793307810,"~/example1.txt"
-'2  4  0  ~/example1.txt
-|4,50,4,0,1793307736,"~/example1.txt"
-'3  1  0  ~/example1.txt
-|4,51,1,0,1793306857,"~/example1.txt"
-'4  1  0  ~/example1.txt
-|4,52,1,0,1793306857,"~/example1.txt"
-'5  1  0  ~/example1.txt
-|4,53,1,0,1793306857,"~/example1.txt"
-'6  1  0  ~/example1.txt
-|4,54,1,0,1793306857,"~/example1.txt"
+'0  11  34  ~/Lab9/Eastside.txt
+|4,48,11,34,1796368839,"~/Lab9/Eastside.txt"
+'1  15  12  ~/Lab9/readdir.sh
+|4,49,15,12,1796368300,"~/Lab9/readdir.sh"
+'2  17  8  ~/Lab9/dirinfo.sh
+|4,50,17,8,1796367934,"~/Lab9/dirinfo.sh"
+'3  13  1  ~/Lab9/wd.sh
+|4,51,13,1,1796367773,"~/Lab9/wd.sh"
+'4  1  2  ~/Lab9/wd.sh
+|4,52,1,2,1796366765,"~/Lab9/wd.sh"
+'5  10  2  ~/Lab9/wd.sh
+|4,53,10,2,1796366765,"~/Lab9/wd.sh"
+'6  118  19  ~/.bashrc
+|4,54,118,19,1796366511,"~/.bashrc"
+'7  117  0  ~/.bashrc
+|4,55,117,0,1796344445,"~/.bashrc"
+'8  117  0  ~/.bashrc
+|4,56,117,0,1796344445,"~/.bashrc"
+'9  1  0  ~/.bashrc
+|4,57,1,0,1796342786,"~/.bashrc"
 
 # Jumplist (newest first):
--'  1  3  ~/Lab7/all_my_life.txt
-|4,39,1,3,1793308454,"~/Lab7/all_my_life.txt"
--'  2  0  ~/Lab7/all_my_life.txt
-|4,39,2,0,1793308266,"~/Lab7/all_my_life.txt"
--'  21  0  ~/Lab7/all_my_life.txt
-|4,39,21,0,1793308254,"~/Lab7/all_my_life.txt"
--'  10  28  ~/Lab7/all_my_life.txt
-|4,39,10,28,1793308222,"~/Lab7/all_my_life.txt"
--'  23  0  ~/Lab7/all_my_life.txt
-|4,39,23,0,1793308221,"~/Lab7/all_my_life.txt"
--'  85  0  ~/Lab7/all_my_life.txt
-|4,39,85,0,1793308160,"~/Lab7/all_my_life.txt"
--'  4  0  ~/example1.txt
-|4,39,4,0,1793307810,"~/example1.txt"
--'  4  0  ~/example1.txt
-|4,39,4,0,1793307810,"~/example1.txt"
--'  4  0  ~/example1.txt
-|4,39,4,0,1793307736,"~/example1.txt"
--'  4  0  ~/example1.txt
-|4,39,4,0,1793307736,"~/example1.txt"
--'  1  0  ~/example1.txt
-|4,39,1,0,1793307702,"~/example1.txt"
--'  1  0  ~/example1.txt
-|4,39,1,0,1793307702,"~/example1.txt"
--'  1  0  ~/example1.txt
-|4,39,1,0,1793307702,"~/example1.txt"
--'  1  0  ~/example1.txt
-|4,39,1,0,1793307702,"~/example1.txt"
--'  1  0  ~/example1.txt
-|4,39,1,0,1793306857,"~/example1.txt"
--'  1  0  ~/example1.txt
-|4,39,1,0,1793306857,"~/example1.txt"
--'  1  0  ~/example1.txt
-|4,39,1,0,1793306857,"~/example1.txt"
--'  1  0  ~/example1.txt
-|4,39,1,0,1793306857,"~/example1.txt"
--'  1  0  ~/example1.txt
-|4,39,1,0,1793306857,"~/example1.txt"
--'  1  0  ~/example1.txt
-|4,39,1,0,1793306857,"~/example1.txt"
--'  1  0  ~/example1.txt
-|4,39,1,0,1793306857,"~/example1.txt"
--'  1  0  ~/example1.txt
-|4,39,1,0,1793306857,"~/example1.txt"
+-'  11  34  ~/Lab9/Eastside.txt
+|4,39,11,34,1796368839,"~/Lab9/Eastside.txt"
+-'  8  0  ~/Lab9/Eastside.txt
+|4,39,8,0,1796368774,"~/Lab9/Eastside.txt"
+-'  1  0  ~/Lab9/Eastside.txt
+|4,39,1,0,1796368654,"~/Lab9/Eastside.txt"
+-'  15  12  ~/Lab9/readdir.sh
+|4,39,15,12,1796368300,"~/Lab9/readdir.sh"
+-'  15  12  ~/Lab9/readdir.sh
+|4,39,15,12,1796368300,"~/Lab9/readdir.sh"
+-'  1  0  ~/Lab9/readdir.sh
+|4,39,1,0,1796368286,"~/Lab9/readdir.sh"
+-'  1  0  ~/Lab9/readdir.sh
+|4,39,1,0,1796368286,"~/Lab9/readdir.sh"
+-'  17  8  ~/Lab9/dirinfo.sh
+|4,39,17,8,1796367934,"~/Lab9/dirinfo.sh"
+-'  17  8  ~/Lab9/dirinfo.sh
+|4,39,17,8,1796367934,"~/Lab9/dirinfo.sh"
+-'  17  8  ~/Lab9/dirinfo.sh
+|4,39,17,8,1796367934,"~/Lab9/dirinfo.sh"
+-'  17  8  ~/Lab9/dirinfo.sh
+|4,39,17,8,1796367934,"~/Lab9/dirinfo.sh"
+-'  1  0  ~/Lab9/dirinfo.sh
+|4,39,1,0,1796367917,"~/Lab9/dirinfo.sh"
+-'  1  0  ~/Lab9/dirinfo.sh
+|4,39,1,0,1796367917,"~/Lab9/dirinfo.sh"
+-'  1  0  ~/Lab9/dirinfo.sh
+|4,39,1,0,1796367917,"~/Lab9/dirinfo.sh"
+-'  1  0  ~/Lab9/dirinfo.sh
+|4,39,1,0,1796367917,"~/Lab9/dirinfo.sh"
+-'  13  1  ~/Lab9/wd.sh
+|4,39,13,1,1796367773,"~/Lab9/wd.sh"
+-'  13  1  ~/Lab9/wd.sh
+|4,39,13,1,1796367773,"~/Lab9/wd.sh"
+-'  13  1  ~/Lab9/wd.sh
+|4,39,13,1,1796367773,"~/Lab9/wd.sh"
+-'  13  1  ~/Lab9/wd.sh
+|4,39,13,1,1796367773,"~/Lab9/wd.sh"
+-'  13  1  ~/Lab9/wd.sh
+|4,39,13,1,1796367773,"~/Lab9/wd.sh"
+-'  13  1  ~/Lab9/wd.sh
+|4,39,13,1,1796367773,"~/Lab9/wd.sh"
+-'  13  1  ~/Lab9/wd.sh
+|4,39,13,1,1796367773,"~/Lab9/wd.sh"
+-'  13  1  ~/Lab9/wd.sh
+|4,39,13,1,1796367773,"~/Lab9/wd.sh"
+-'  1  155  ~/Lab9/wd.sh
+|4,39,1,155,1796367757,"~/Lab9/wd.sh"
+-'  1  155  ~/Lab9/wd.sh
+|4,39,1,155,1796367757,"~/Lab9/wd.sh"
+-'  1  155  ~/Lab9/wd.sh
+|4,39,1,155,1796367757,"~/Lab9/wd.sh"
+-'  1  155  ~/Lab9/wd.sh
+|4,39,1,155,1796367757,"~/Lab9/wd.sh"
+-'  1  155  ~/Lab9/wd.sh
+|4,39,1,155,1796367757,"~/Lab9/wd.sh"
+-'  1  155  ~/Lab9/wd.sh
+|4,39,1,155,1796367757,"~/Lab9/wd.sh"
+-'  1  155  ~/Lab9/wd.sh
+|4,39,1,155,1796367757,"~/Lab9/wd.sh"
+-'  1  155  ~/Lab9/wd.sh
+|4,39,1,155,1796367757,"~/Lab9/wd.sh"
+-'  10  2  ~/Lab9/wd.sh
+|4,39,10,2,1796366765,"~/Lab9/wd.sh"
+-'  10  2  ~/Lab9/wd.sh
+|4,39,10,2,1796366765,"~/Lab9/wd.sh"
+-'  10  2  ~/Lab9/wd.sh
+|4,39,10,2,1796366765,"~/Lab9/wd.sh"
+-'  10  2  ~/Lab9/wd.sh
+|4,39,10,2,1796366765,"~/Lab9/wd.sh"
+-'  10  2  ~/Lab9/wd.sh
+|4,39,10,2,1796366765,"~/Lab9/wd.sh"
+-'  10  2  ~/Lab9/wd.sh
+|4,39,10,2,1796366765,"~/Lab9/wd.sh"
+-'  10  2  ~/Lab9/wd.sh
+|4,39,10,2,1796366765,"~/Lab9/wd.sh"
+-'  10  2  ~/Lab9/wd.sh
+|4,39,10,2,1796366765,"~/Lab9/wd.sh"
+-'  1  0  ~/Lab9/wd.sh
+|4,39,1,0,1796366737,"~/Lab9/wd.sh"
+-'  1  0  ~/Lab9/wd.sh
+|4,39,1,0,1796366737,"~/Lab9/wd.sh"
+-'  1  0  ~/Lab9/wd.sh
+|4,39,1,0,1796366737,"~/Lab9/wd.sh"
+-'  1  0  ~/Lab9/wd.sh
+|4,39,1,0,1796366737,"~/Lab9/wd.sh"
+-'  1  0  ~/Lab9/wd.sh
+|4,39,1,0,1796366737,"~/Lab9/wd.sh"
+-'  1  0  ~/Lab9/wd.sh
+|4,39,1,0,1796366737,"~/Lab9/wd.sh"
+-'  1  0  ~/Lab9/wd.sh
+|4,39,1,0,1796366737,"~/Lab9/wd.sh"
+-'  1  0  ~/Lab9/wd.sh
+|4,39,1,0,1796366737,"~/Lab9/wd.sh"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  118  19  ~/.bashrc
+|4,39,118,19,1796366511,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
+-'  117  0  ~/.bashrc
+|4,39,117,0,1796366431,"~/.bashrc"
 
 # History of marks within files (newest to oldest):
+
+> ~/Lab9/Eastside.txt
+	*	1796368828	0
+	"	11	34
+	^	11	35
+	.	11	34
+	+	1	12
+	+	2	0
+	+	2	13
+	+	3	0
+	+	7	33
+	+	8	0
+	+	9	0
+	+	11	34
+
+> ~/Lab9/readdir.sh
+	*	1796368300	0
+	"	15	12
+	^	15	13
+	.	15	12
+	+	15	12
+
+> ~/Lab9/dirinfo.sh
+	*	1796367933	0
+	"	17	8
+	^	17	9
+	.	17	8
+	+	17	8
+
+> ~/Lab9/wd.sh
+	*	1796367771	0
+	"	13	1
+	^	13	2
+	.	13	1
+	+	1	2
+	+	1	0
+	+	1	155
+	+	1	11
+	+	13	1
+
+> ~/.bashrc
+	*	1796366509	0
+	"	118	19
+	^	118	20
+	.	118	19
+	+	119	0
+	+	117	1
+	+	117	2
+	+	118	19
+
+> ~/.vimrc
+	*	1794357501	0
+	"	8	15
+	^	8	16
+	.	8	15
+	+	8	15
+
+> ~/Lab8/Iris_data_sorted.csv
+	*	1794357368	0
+	"	1	51
+	^	1	52
+	.	1	52
+	+	1	52
+
+> ~/Lab8/Iris_data.csv
+	*	1794357090	0
+	"	7	0
+	.	1	0
+	+	1	0
+
+> ~/Lab8/substitution
+	*	1794356534	0
+	"	5	0
+	^	1	55
+	.	1	0
+	+	1	54
+	+	2	0
+	+	1	0
+	+	2	0
+	+	3	0
+	+	1	0
 
 > ~/Lab7/all_my_life.txt
 	*	1793308448	0
